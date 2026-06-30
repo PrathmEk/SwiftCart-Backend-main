@@ -1,0 +1,14 @@
+spring:
+  jpa:
+    show-sql: false
+    hibernate:
+      ddl-auto: ${JPA_DDL_AUTO:validate}
+
+server:
+  error:
+    include-stacktrace: never
+
+logging:
+  level:
+    root: INFO
+    com.swiftcart: INFO

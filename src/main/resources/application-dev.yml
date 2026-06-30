@@ -1,0 +1,10 @@
+spring:
+  jpa:
+    show-sql: true
+  jackson:
+    serialization:
+      indent-output: true
+
+server:
+  error:
+    include-stacktrace: always
